@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty: The One-Liner Groan-Off
+"""make.fun bounty entry: The One-Liner Groan-Off.
 
-A tiny one-liner joke program. Run it and it prints the joke.
+A one-liner built to earn the loudest groan in the room.
+Run it, read it, groan — then admit it was worth it.
 """
 
-JOKE = "My code has no bugs — it just develops unexpected features, like my excuses for missing standup. The groan is the feature."
+GROAN = (
+    "I told my code a joke about itself — it groaned, segfaulted, "
+    "and filed a formal complaint with HR. The ticket is still open."
+)
 
 
-def tell_joke():
-    """Return the one-line joke for this bounty."""
-    return JOKE
+def groan():
+    """Return the groan-worthy one-liner."""
+    return GROAN
 
 
 def main():
-    print(tell_joke())
+    print(groan())
 
 
 if __name__ == "__main__":
